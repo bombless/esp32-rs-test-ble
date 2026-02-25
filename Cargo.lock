@@ -1330,6 +1330,7 @@ name = "scanner"
 version = "0.0.0"
 dependencies = [
  "bt-hci",
+ "bytemuck",
  "critical-section",
  "embassy-executor",
  "embassy-futures",
